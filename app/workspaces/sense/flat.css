@@ -1,0 +1,5 @@
+/* The Demo's flat network. Drawn in a 1920 by 1000 space and scaled to fit. */
+.nf { position: absolute; inset: 0; overflow: hidden; background: #06080a; }
+.nf-box { position: absolute; left: 0; top: 0; width: 1920px; height: 1000px; transform-origin: 0 0; }
+.nf-canvas { display: block; width: 1920px; height: 1000px; }
+.nf-tags { position: absolute; right: 44px; top: 28px; display: flex; gap: 8px; }
