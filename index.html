@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOUND Command: finding people through walls with a Wi-Fi neural network</title>
+<meta name="description" content="HOUND is a low-cost search-and-rescue rover that listens through walls with a Wi-Fi neural network. HOUND Command is its operations console. The network runs live on this page. Every result is from simulation and is labelled.">
+<meta name="theme-color" content="#07090c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HOUND Command">
+<meta property="og:description" content="A low-cost rover that listens through walls with a Wi-Fi neural network, and the console a rescue team would run it from. Student project; results are from simulation.">
+<meta property="og:image" content="assets/img/landing/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/img/landing/og.jpg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/img/landing/hero.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/brand/fonts/instrument-serif-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/brand/fonts/instrument-sans-latin-wdth-normal.woff2" crossorigin>
+<link rel="stylesheet" href="app/ui/tokens.css">
+<link rel="stylesheet" href="landing/landing.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/",
+  "d3": "./vendor/d3/d3-7.9.0.js"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#moment">Skip to the story</a>
+
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#top" aria-label="HOUND Command, back to the top"><i aria-hidden="true"></i><b>HOUND</b><span>Command</span></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#rover">Rover</a>
+    <a href="#network">Network</a>
+    <a href="#command">Live console</a>
+    <a href="#tour">Workspaces</a>
+    <a href="#real">What is real</a>
+    <a href="#built">Timeline</a>
+  </nav>
+  <div class="nav-actions">
+    <a class="lbtn lbtn-quiet" href="login.html">Sign in</a>
+    <a class="lbtn lbtn-solid" href="app/">Open the console<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.500 4l4 4-4 4"/></svg></a>
+  </div>
+</header>
+
+<main>
+<!-- 1. The moment: one continuous film of four stills, scrubbed by the scroll (landing/film.js) -->
+<section class="film pin" id="top" data-scene="film" aria-labelledby="hero-title">
+  <span class="anchor" id="moment" aria-hidden="true"></span>
+  <div class="stick" id="film-stick">
+    <div class="film-art" aria-hidden="true">
+      <img class="film-img" src="assets/img/landing/hero.webp" width="1672" height="941" alt="" decoding="async" fetchpriority="high">
+      <canvas class="film-gl" id="film-gl"></canvas>
+      <div class="film-scrim"></div>
+    </div>
+    <div class="hero-body beat is-on" data-beat="0">
+      <div class="hero-copy">
+        <h1 id="hero-title">We built a way to find trapped survivors with a Wi-Fi neural network.</h1>
+        <p class="hero-lede">HOUND is a low-cost rover that drives into buildings that are not safe for people, stops, and listens through the walls. HOUND Command is the console a rescue team would run it from.</p>
+        <div class="hero-cta">
+          <a class="lbtn lbtn-solid lbtn-lg" href="app/">Open the console<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.500 4l4 4-4 4"/></svg></a>
+          <a class="lbtn lbtn-line lbtn-lg" href="#command">Watch a mission run on this page</a>
+        </div>
+        <p class="hero-honest">A student project. Every result here comes from simulation.</p>
+      </div>
+      <a class="hero-proof" id="hero-proof" href="#network" aria-label="The Wi-Fi neural network is running in this page. Jump to the live proof.">
+        <div class="hp-head"><span class="rl rl-live-ai">Live AI</span><span class="hp-title">The network, running in this page</span></div>
+        <canvas id="hp-canvas" width="400" height="104" aria-hidden="true"></canvas>
+        <div class="hp-row"><span id="hp-what">Loading the network (5 MB)</span><span class="num" id="hp-ms"></span></div>
+        <div class="hp-out"><b id="hp-says">&nbsp;</b><span class="num" id="hp-p"></span></div>
+        <div class="hp-track" aria-hidden="true"><i id="hp-bar"></i><u id="hp-thr"></u></div>
+        <div class="hp-foot"><span id="hp-truth">&nbsp;</span><span>See all 30 windows</span></div>
+      </a>
+    </div>
+    <div class="beat beat-l" data-beat="1" data-img="assets/img/landing/hero-block.webp">
+      <div class="beat-copy">
+        <h2>Is anyone alive in there?</h2>
+        <p>On 26 August 2026 the Bhote Koshi flooded its valley on the border of Nepal and Tibet. By 15 September about 1,399 lives were counted lost, and about 5,130 people were still missing.</p>
+        <small>Figures: Nepal's disaster authority, as cited in the team's earlier write-up.</small>
+      </div>
+    </div>
+    <div class="beat beat-l" data-beat="2" data-img="assets/img/landing/scene-corridor.webp">
+      <div class="beat-copy">
+        <h2>The walls may not hold for whoever goes in to look.</h2>
+        <p>Radar that senses a person through a wall exists. The units rescue teams use cost thousands of dollars. We wanted to know how much of that job cheap parts and a small neural network could do.</p>
+      </div>
+    </div>
+    <div class="beat beat-r" data-beat="3" data-img="assets/img/landing/scene-rover.webp">
+      <div class="beat-copy">
+        <h2>So we send a rover. It stops, goes quiet, and listens.</h2>
+        <p>Wi-Fi passes through the wall. A body on the other side changes how it arrives.</p>
+      </div>
+    </div>
+    <p class="film-caption" id="film-caption">Illustration of a Himalayan valley after a flood. The Bhote Koshi flood of 26 August 2026 was real; the search on this site is a simulated exercise.</p>
+    <div class="film-marks" id="film-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- 2. HOUND -->
+<section class="rover pin" id="rover" data-scene="rover" aria-labelledby="rover-title">
+  <div class="stick">
+    <div class="rover-stage" id="rover-stage" role="img" aria-label="A 3-D model of the HOUND rover as built: black aluminium frame, four mecanum wheels, a white foam-board mast with a webcam, a radar and wiring. It turns and comes apart as you scroll.">
+      <img class="rover-poster" id="rover-poster" src="assets/img/landing/rover-real-graded.webp" width="1060" height="596" alt="The real HOUND rover" loading="lazy" hidden>
+      <div class="rover-status" id="rover-status" role="status"></div>
+      <svg class="rover-lines" id="rover-lines" aria-hidden="true"></svg>
+      <div class="rover-tags" id="rover-tags" aria-hidden="true"></div>
+    </div>
+    <div class="wrap rover-grid">
+      <div class="rover-copy">
+        <h2 id="rover-title">It goes where people should not, stops, and listens.</h2>
+        <p class="rover-lede"><span class="rl rl-real">Built</span>The rover exists and drives. This is a 3-D model of it, made part by part.</p>
+        <ol class="rover-steps" id="rover-steps">
+          <li>
+            <h3>A frame, four motors, four odd wheels</h3>
+            <p>An aluminium extrusion frame on four 80 mm mecanum wheels, each driven by a NEMA 17 stepper. It drives forward, sideways and turns on the spot, which is what a doorway full of debris asks for.</p>
+            <dl><div><dt>Drive</dt><dd>4 × NEMA 17, DRV8825 drivers</dd></div><div><dt>Power</dt><dd>3S 2200 mAh LiPo</dd></div></dl>
+          </li>
+          <li>
+            <h3>Wi-Fi that feels a body move</h3>
+            <p>One ESP32-S3 sends 100 Wi-Fi probes a second. A second ESP32-S3 on the rover measures how each one arrives on 51 subcarriers. A person in the room changes that pattern. A neural network on the Raspberry Pi reads ten seconds of it.</p>
+            <dl><div><dt>Answer</dt><dd>Person or no one; still or moving</dd></div><div><dt>Window</dt><dd>10 s, rover stopped</dd></div></dl>
+          </li>
+          <li>
+            <h3>Radar for where, heat to be sure</h3>
+            <p>An HLK-LD2450 24 GHz radar tracks a moving person: x, y and speed. Two HLK-LD2410C radars give range and look for the slow, repeating motion of breathing. An MLX90640 thermal camera sees body heat once a person is in view. A webcam shows the operator the room.</p>
+            <dl><div><dt>Position</dt><dd>From the radar</dd></div><div><dt>Thermal</dt><dd>32 × 24 px, line of sight</dd></div></dl>
+          </li>
+          <li>
+            <h3>It stops by itself</h3>
+            <p>A Raspberry Pi 4 runs the sensors and the network. An Arduino UNO R4 runs the motors, and cuts them 400 ms after the Pi goes quiet, so the rover stops by itself when a link drops.</p>
+            <dl><div><dt>Exists today</dt><dd>The rover and its web remote</dd></div></dl>
+          </li>
+        </ol>
+        <div class="rover-ticks" id="rover-ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="rover-note">Made from the CAD and a photograph. The positions of the boards the photograph hides are approximate. <a href="app/#/rover">Take it apart in the console</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. The real AI -->
+<section class="network" id="network" aria-labelledby="network-title">
+  <canvas class="net-ridge" id="net-ridge" role="img" aria-label="The Wi-Fi window being read below, drawn as 52 ridges: one line for each row of signal strength over ten seconds"></canvas>
+  <p class="net-ridge-cap" id="net-ridge-cap"></p>
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="network-title">The network is running on your computer right now.</h2>
+      <p class="sec-lede"><span class="rl rl-live-ai">Live AI</span>A 1-D convolutional network with <span class="num">23,372</span> parameters, written from scratch in NumPy with every gradient derived by hand. The same weights run here in JavaScript. Pick a ten-second Wi-Fi window it has never seen and watch it answer.</p>
+    </header>
+    <div class="proof" id="proof"><p class="proof-wait" role="status">Loading the network and 30 test windows (5 MB)</p></div>
+    <p class="fineprint">Every window is simulated: a person modelled in Blender, placed behind a wall in a Wi-Fi channel simulator that adds the ESP32's own faults. The timing is measured on this computer.</p>
+
+    <div class="truth" id="truth">
+      <div class="truth-head">
+        <h3>Its results, on people it never saw</h3>
+        <p>Measured on 955 simulated test windows, split by person: the people in them were never seen in training. The complete table is in the console, under Advanced, Wi-Fi AI, Test set.</p>
+      </div>
+      <div class="truth-row"><div class="truth-pair">
+        <figure class="big-num">
+          <div class="bn-value"><span class="num" data-count="86.9" data-dec="1">86.9</span><small>%</small></div>
+          <figcaption><b>A moving person behind the wall is found.</b> In simulation.</figcaption>
+        </figure>
+        <figure class="big-num">
+          <div class="bn-value"><span class="num" data-count="91.5" data-dec="1">91.5</span><small>%</small></div>
+          <figcaption><b>Still or moving is told apart,</b> when someone is there. In simulation.</figcaption>
+        </figure>
+      </div>
+      <div class="truth-bars" id="truth-bars" role="img" aria-label="Results on the 955 simulated test windows: moving person found 86.9 percent; still or moving answered correctly 91.5 percent; empty room called empty 88.9 percent."></div></div>
+      <details class="why-fold">
+      <summary>How the network was built</summary>
+      <div class="why">
+        <div class="why-col">
+          <h4>Written from scratch</h4>
+          <p>Three convolutions, pooling and two heads, in NumPy: <span class="num">23,372</span> parameters. Every gradient was derived by hand and checked against finite differences.</p>
+        </div>
+        <div class="why-col">
+          <h4>Trained on messy signals</h4>
+          <p>The channel simulator adds the ESP32's own gain jumps, drift, noise, lost packets and timing jitter, and runs a fan in a third of the empty rooms. The network learns from signals with the faults of a cheap radio.</p>
+        </div>
+        <div class="why-col">
+          <h4>Three sensors, one answer</h4>
+          <p>Wi-Fi reads presence and movement, radar gives the position, and the thermal camera looks for body heat. Every reading moves the odds, and every step is shown.</p>
+        </div>
+      </div>
+      </details>
+    </div>
+
+    <div class="answer" id="answer">
+     <div class="answer-l">
+      <div class="answer-head">
+        <h3>It listens, moves, and listens again</h3>
+        <p>Three things around the network make it a search tool.</p>
+      </div>
+      <ol class="answer-steps">
+        <li><span class="num">1</span><div><b>Fuse.</b> The network's answer is combined with radar and thermal by Bayes' rule, one likelihood ratio per reading. One quiet reading moves the odds a little; a room stays open.</div></li>
+        <li><span class="num">2</span><div><b>Look again.</b> A lead stays open down to 15 %. The rover is sent to a second position for another reading before anyone is told a room is clear.</div></li>
+        <li><span class="num">3</span><div><b>A person decides.</b> The console plans the route in. It does not move anyone until an operator approves it.</div></li>
+      </ol>
+     </div>
+      <div class="ladder" id="ladder"><p class="proof-wait" role="status">Running the scripted mission to get a worked example</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOUND Command, live -->
+<section class="command" id="command" aria-labelledby="command-title">
+  <div class="wrap">
+    <header class="sec-head sec-head-row">
+      <div>
+        <h2 id="command-title">This is the console. The mission below is running, not recorded.</h2>
+      </div>
+      <p class="sec-lede"><span class="rl rl-sim">Simulated scenario</span><span class="rl rl-live-algo">Live planner and fusion</span><span class="rl rl-live-ai">Live network</span><br>A drone maps the block. The rover drives in, stops at four places and listens for ten seconds at each. A fan and a hot pipe are recognised and ruled out. Two people are found inside, one outside. A route is planned around the damage and waits for approval.</p>
+    </header>
+  </div>
+  <div class="cmd" id="cmd">
+    <div class="cmd-stage" id="cmd-stage">
+      <div class="cmd-twin" id="cmd-twin"></div>
+      <canvas class="cmd-plan" id="cmd-plan" role="img" aria-label="Plan view of the simulated site: the school block, the rover, the drone, hazards and the people found so far"></canvas>
+      <div class="cmd-hud cmd-hud-tl">
+        <div class="cmd-phase"><b id="cmd-phase">Loading</b><span class="num" id="cmd-clock">00:00</span></div>
+        <p id="cmd-hint">The mission starts when this section is on screen.</p>
+        <ol class="cmd-phases" id="cmd-phases" aria-label="Mission phases"></ol>
+      </div>
+      <div class="cmd-hud cmd-hud-tr">
+        <h3>Findings<span class="num" id="cmd-count">0</span></h3>
+        <ul id="cmd-finds"><li class="cmd-empty">Nothing found yet.</li></ul>
+        <h3 class="cmd-rooms-h">Rooms<span id="cmd-cover-note">8 to search</span></h3>
+        <div class="cmd-rooms" id="cmd-rooms"></div>
+      </div>
+      <div class="cmd-hud cmd-hud-bl">
+        <h3>Mission log</h3>
+        <ol id="cmd-log" aria-live="off"></ol>
+      </div>
+      <div class="cmd-view" id="cmd-view" hidden></div>
+    </div>
+    <div class="cmd-bar">
+      <div class="cmd-ctl">
+        <button class="lbtn lbtn-line" id="cmd-play" type="button" aria-pressed="false">Pause</button>
+        <button class="lbtn lbtn-line" id="cmd-reset" type="button">Restart</button>
+        <div class="lseg" role="group" aria-label="Simulation speed" id="cmd-speed">
+          <button type="button" data-speed="4" aria-pressed="false">4×</button>
+          <button type="button" data-speed="8" aria-pressed="true">8×</button>
+          <button type="button" data-speed="16" aria-pressed="false">16×</button>
+        </div>
+        <span class="cmd-note">Simulated time. Eleven minutes of mission in about eighty seconds at 8×.</span>
+      </div>
+      <a class="lbtn lbtn-solid" href="app/#/mission">Take the controls in the console<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.500 4l4 4-4 4"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="fineprint">The block of buildings, the people, the damage and the radar, thermal and drone readings are invented for a training exercise placed in Timure, Nepal. The Wi-Fi network, the route planner and the fusion arithmetic run for real, in this page. The console only shows what its sensors found; it is never told where the people are.</p>
+  </div>
+</section>
+
+<!-- 5. Workspaces -->
+<section class="tour" id="tour" aria-labelledby="tour-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="tour-title"><span id="tour-count">Twenty-four</span> workspaces around one mission.</h2>
+      <p class="sec-lede">Each one does a single job and carries a label that says how real it is. Every picture is a capture of the running console, taken with Demo mode on.</p>
+    </header>
+    <div class="tour-grid">
+      <div class="tour-list" id="tour-list"></div>
+      <div class="tour-frame" id="tour-frame" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. What is real -->
+<section class="real" id="real" aria-labelledby="real-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="real-title">What is real, and how to check it.</h2>
+      <p class="sec-lede">The console uses seven labels: Live AI, Live algorithm, Real data, Built, Your device, Simulated and Concept. Every workspace wears one. Here is what stands behind each one.</p>
+    </header>
+    <div class="ledger" role="table" aria-label="What is real and what is simulated">
+      <div class="ledger-row ledger-head" role="row"><span role="columnheader">Label</span><span role="columnheader">What carries it</span><span role="columnheader">How you can check</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-live-ai">Live AI</span></span><span role="cell"><b>The Wi-Fi neural network.</b> The trained weights, running in your browser on held-out test windows.</span><span role="cell">Its output matches the Python reference on all 30 bundled windows. The check runs above, on this page.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-live-algo">Live algorithm</span></span><span role="cell"><b>Route planning, sensor fusion, coverage and residual risk.</b> Real computation on simulated input.</span><span role="cell">Change the map in the console and the route is planned again. Every fusion step is shown with its number.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-real">Built</span></span><span role="cell"><b>The rover.</b> Frame, drive, sensors, firmware, a web remote and the 400 ms fail-safe.</span><span role="cell">It is in the project film. It is not connected to this console.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-real">Real data</span></span><span role="cell"><b>The valley and the earthquakes.</b> Terrain and satellite imagery of Timure, and the USGS earthquake feed.</span><span role="cell">Each workspace that uses them says so. The exercise set there is invented.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-real">Your device</span></span><span role="cell"><b>Your own microphone,</b> when you use it to listen for tapping.</span><span role="cell">The browser asks you first.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-sim">Simulated</span></span><span role="cell"><b>The scenario.</b> The block of buildings, the people, the damage, the rover's and drone's motion, and the radar, thermal and drone readings.</span><span role="cell">Stated in the console. The terrain and satellite imagery of the valley are real data; nothing in the exercise happened.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-sim">Design value</span></span><span role="cell"><b>Fusion likelihoods for radar, thermal, drone and acoustic evidence.</b> Set by the design.</span><span role="cell">Marked "design value" beside the number. The Wi-Fi network's likelihood is measured on its test set.</span></div>
+      <div class="ledger-row" role="row"><span role="cell"><span class="rl rl-concept">Concept</span></span><span role="cell"><b>The drone, a second rover, relay beacons, gas sensing, the phone finder.</b> Drawn to show the idea.</span><span role="cell">Only one rover exists. These are labelled Concept in the console.</span></div>
+      <div class="ledger-row ledger-not" role="row"><span role="cell"><span class="rl rl-none">Next</span></span><span role="cell"><b>The first recordings with real people.</b> So far the network is trained and tested on simulated people.</span><span role="cell">Every percentage on this page is from simulation.</span></div>
+    </div>
+    <p class="real-coda">The priority order the console suggests is a planning aid, not a medical assessment. The console reports where a person is likely present.</p>
+  </div>
+</section>
+
+<!-- 7. Before and during -->
+<section class="built" id="built" aria-labelledby="built-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="built-title">How HOUND came together.</h2>
+    </header>
+    <div class="built-grid">
+      <div class="built-col">
+        <figure><img src="assets/img/landing/rover-real-graded.webp" width="1060" height="596" alt="The real HOUND rover on a wooden floor, a frame from the project film" loading="lazy" decoding="async"><figcaption><span class="rl rl-real">Real footage</span>The rover, a frame from the project film of 15 November. The floor is darkened</figcaption></figure>
+        <h3>Existed before</h3>
+        <ul>
+          <li><b>The rover.</b> Frame, mecanum drive, wiring, sensors, the Arduino and ESP32 firmware, the web remote.</li>
+          <li><b>The Wi-Fi neural network.</b> The Blender people, the channel simulator, the training code and the test results. Trained and evaluated on 15 November 2026.</li>
+          <li><b>The project film,</b> 15 November 2026.</li>
+          <li><b>An earlier console and landing page.</b> One flat screen: a satellite map, a route button with approval, sensor panels on simulated readings, and a first version of the network in the browser. Built as an earlier one-page prototype.</li>
+        </ul>
+      </div>
+      <div class="built-axis" aria-hidden="true"><i></i><span class="num">23 Nov</span></div>
+      <div class="built-col built-now">
+        <figure id="built-shot"><img src="assets/img/landing/ws-mission.jpg" width="1680" height="1000" alt="" loading="lazy" decoding="async"><figcaption><span class="rl rl-sim">Simulated</span>HOUND Command</figcaption></figure>
+        <h3>HOUND Command console. First commit 23 November 2026.</h3>
+        <ul id="built-now">
+          <li><b>HOUND Command, from scratch.</b> A mission simulator, a world model, a hazard-aware route planner and Bayesian fusion, with the network rerun and checked against Python inside it.</li>
+          <li><b>A 3-D operating picture.</b> The site, the rover, the search and the route, drawn live from the simulator's state.</li>
+          <li><b><span id="built-count">The</span> workspaces</b> shown above, each with its reality label. A Demo mode and an Advanced mode.</li>
+          <li><b>This page,</b> with the network and the mission running in it.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Team and links -->
+<section class="open" id="open" aria-labelledby="open-title" data-scene="open">
+  <figure class="open-plate">
+    <img src="assets/img/landing/scene-staging.webp" width="1664" height="936" alt="Illustration: a rescue staging tent at dusk with equipment cases, a laptop showing a dark map, helmets with headlamps, and a small drone on a landing pad" loading="lazy" decoding="async">
+    <figcaption>Illustration. The drone is a concept.</figcaption>
+  </figure>
+  <div class="wrap open-grid">
+    <div>
+      <h2 id="open-title">The mission plays by itself. Then it is yours.</h2>
+      <div class="open-cta">
+        <a class="lbtn lbtn-solid lbtn-lg" href="app/">Open the console<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.500 4l4 4-4 4"/></svg></a>
+        <a class="lbtn lbtn-line lbtn-lg" href="login.html">Sign in with a name</a>
+      </div>
+    </div>
+    <dl class="open-links" id="open-links">
+      <div><dt>Author</dt><dd>Niss</dd></div>
+      <div><dt>Code</dt><dd><a href="https://github.com/Niss54/Hound-Ultra" rel="noopener">github.com/Niss54/Hound-Ultra</a></dd></div>
+      <div><dt>Licence</dt><dd>MIT License</dd></div>
+      <div><dt>Best viewed</dt><dd>On a laptop or desktop, in Chrome, Edge or Safari</dd></div>
+    </dl>
+  </div>
+  <footer class="foot wrap">
+    <p>HOUND Command is a student project and a training exercise. The Bhote Koshi flood of 26 August 2026 was real; we name it with respect for the people it affected. The block of buildings, the people, the damage and every reading shown here are invented.</p>
+    <p class="foot-row"><a href="#top">Back to the top</a><a href="#real">What is real</a><a href="login.html">Sign in</a></p>
+  </footer>
+</section>
+</main>
+<noscript><p style="padding:24px">The live parts of this page need JavaScript. The console is at <a href="app/">app/</a>.</p></noscript>
+<script type="module" src="landing/main.js"></script>
+</body>
+</html>
