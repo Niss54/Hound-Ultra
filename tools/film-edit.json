@@ -1166,7 +1166,7 @@
    "clip": "end",
    "a": 13.6,
    "d": 3.615,
-   "card": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,9,.88) 0%,rgba(5,7,9,.74) 55%,rgba(5,7,9,.22) 100%)\"></div><div style=\"position:absolute;left:112px;top:352px;color:#f2f5f8\"><div style=\"font:400 128px/1 HSerif;letter-spacing:-.015em\">HOUND</div><div style=\"font:400 60px/1.12 HSerif;margin-top:26px;color:#ff7a54;letter-spacing:-.01em\">Finding people trapped under rubble, with Wi-Fi.</div><div style=\"font:400 25px/1.5 HSans;margin-top:22px;color:#aab4bf\">Rover and neural network: built by us. Every search shown: simulated.<br>Console built 21 to 28 November 2026.</div></div>",
+   "card": "<div style=\"position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,9,.88) 0%,rgba(5,7,9,.74) 55%,rgba(5,7,9,.22) 100%)\"></div><div style=\"position:absolute;left:112px;top:352px;color:#f2f5f8\"><div style=\"font:400 128px/1 HSerif;letter-spacing:-.015em\">HOUND</div><div style=\"font:400 60px/1.12 HSerif;margin-top:26px;color:#ff7a54;letter-spacing:-.01em\">Finding people trapped under rubble, with Wi-Fi.</div><div style=\"font:500 30px/1.5 HSans;margin-top:44px;color:#f2f5f8\">hound-ultra.vercel.app</div><div style=\"font:400 25px/1.5 HSans;margin-top:22px;color:#aab4bf\">Rover and neural network: built by us. Every search shown: simulated.<br>Console built 21 to 28 November 2026.</div></div>",
    "card_at": 0.25,
    "fi": 0.25,
    "fo": 1.0,

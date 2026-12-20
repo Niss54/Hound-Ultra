@@ -3,7 +3,7 @@
 **People get trapped under rubble. Wi-Fi passes through walls, and a living body changes it. We built a neural network that
 reads that change, a rover that carries it, and this console to run the search.**
 
-Best viewed in Chrome or Edge on a laptop, 1440 pixels wide or more.
+**Live:** https://hound-ultra.vercel.app (Chrome or Edge on a laptop, 1440 pixels wide or more)
 
 The rover is built. The neural network is real and runs in your browser. The disaster, the people and every reading on screen
 are a training exercise: simulated, and labelled that way on every screen.

@@ -4,6 +4,7 @@
 
 **Name:** HOUND Command
 **Author:** Niss
+**Live:** https://hound-ultra.vercel.app
 **Code:** https://github.com/Niss54/Hound-Ultra
 **Licence:** MIT (`Copyright (c) 2026 Niss`)
 **Tagline:** A low-cost rover, a custom Wi-Fi neural network, and a 24-workspace browser console that tell a rescue team which room to open first.

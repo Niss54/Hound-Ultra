@@ -12,7 +12,7 @@ Use `story.md` and `disclosure.md` as your master Devpost portfolio entry so you
    - AI / ML / Computer Vision track *(emphasize the from-scratch 23,372-param CNN, messy-channel training decision, Model Forge, 10+ in-browser models)*
    - Disaster Relief / Social Impact / Open track *(emphasize Timure flood need, $261.37 vs $6,000–$42,979 cost, 2.0 vs 4.0 rooms opened)*
 3. **Fill in the 3 live links on Devpost** *(kept blank in repo so nothing stale leaks)*:
-   - **Try it URL:** your fresh Vercel URL
+   - **Try it URL:** `https://hound-ultra.vercel.app`
    - **Source code URL:** `https://github.com/Niss54/Hound-Ultra`
    - **Video URL:** your public/unlisted YouTube or Vimeo demo link (check event max duration — many cap at **2–3 min**!)
 4. **Update the solo/team line:** Currently set to solo (**Niss**). Add teammates on Devpost if anyone joins for a specific event.

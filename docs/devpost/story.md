@@ -1,4 +1,4 @@
-**Code:** [github.com/Niss54/Hound-Ultra](https://github.com/Niss54/Hound-Ultra)
+**Try it:** [hound-ultra.vercel.app](https://hound-ultra.vercel.app) · **Code:** [github.com/Niss54/Hound-Ultra](https://github.com/Niss54/Hound-Ultra)
 
 ## Someone is alive behind that wall. The Wi-Fi signal already knows it.
 
@@ -107,7 +107,7 @@ A copilot turns plain words into one of 19 console actions, and on-device langua
 
 **Open one link, and the whole search runs in front of you.**
 
-**Access.** Open the console in Chrome, press **Open the console**, then **Watch the demo** (about five minutes). It needs no install, no account and no payment. For the robot code, `python3 robot/sim/cases.py` reruns every case.
+**Access.** Open [hound-ultra.vercel.app](https://hound-ultra.vercel.app) in Chrome, press **Open the console**, then **Watch the demo** (about five minutes). It needs no install, no account and no payment. For the robot code, `python3 robot/sim/cases.py` reruns every case.
 
 **The main task:** start from a building nobody can see into and end with a ranked list of rooms and a safe route to each person. **A good result** confirms or flags every hidden person, never clears a room with someone in it, never calls an empty room a person and never touches a wall.
 
@@ -130,7 +130,7 @@ A copilot turns plain words into one of 19 console actions, and on-device langua
 
 - **D1:** every screen leads with one chance per room and the reason for it. The details sit one level down, in Advanced.
 - **D2:** one list puts the most likely room first, so nobody compares raw signals.
-- **D3:** the hand-over report writes itself from the mission, with the positions, the chances, the readings behind each chance and the route.
+- **D3:** the hand-over report writes itself from the mission, with the positions, the chances, the readings behind each chance and the route ([live](https://hound-ultra.vercel.app/app/#/report)).
 - **D4:** the odds rise reading by reading, next to the reading that moved them (video 2:33 to 3:09).
 
 ## 5. What are the current limitations, and what happens when something goes wrong?

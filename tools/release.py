@@ -2,7 +2,7 @@
 """release.py: copy the site to a clean folder, so what is deployed is exactly what was checked.
 
     python3 tools/release.py snapshot            copy the site to ~/Developer/.hound-release/site
-    python3 tools/release.py deploy              deploy that folder to the hound-command project (production)
+    python3 tools/release.py deploy              deploy that folder to the hound-ultra project (production)
 
 Agents edit the working tree at the same time, so the live site is never deployed from it directly.
 """
@@ -29,7 +29,7 @@ def snapshot():
     print(f"{OUT}: {size / 1e6:.1f} MB")
 
 def deploy():
-    link = subprocess.run([VERCEL, "link", "--yes", "--project", "hound-command"], cwd=OUT, text=True, capture_output=True)
+    link = subprocess.run([VERCEL, "link", "--yes", "--project", "hound-ultra"], cwd=OUT, text=True, capture_output=True)
     print(link.stdout[-400:], link.stderr[-400:])
     r = subprocess.run([VERCEL, "deploy", "--prod", "--yes"], cwd=OUT, text=True, capture_output=True)
     print(r.stdout[-800:], r.stderr[-1500:])

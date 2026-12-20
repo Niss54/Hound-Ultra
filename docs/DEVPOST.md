@@ -1,7 +1,7 @@
 # Devpost draft (GenHacks)
 
 Target event: GenHacks (1 November to 26 December 2026, 5:00 pm ET) · Solo submission by Niss.
-Code: https://github.com/Niss54/Hound-Ultra
+Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra
 See also the ready-to-paste GenHacks pack in `docs/devpost/genhacks/` (`README.md`, `story.md`, `disclosure.md`).
 The text that was submitted is longer than this draft: it adds a model table, the measured algorithms and all 24 workspaces (sections 6 and 7).
 Every number here is in docs/FACTS.md, docs/ROBOT_RESULTS.md or data/baselines.json.
@@ -171,7 +171,7 @@ simulated, and the console is not yet connected to the rover.
 
 **Design choices that cut effort (D1 to D4).** The main thing on every screen is the chance for each room and the reason for it. Details sit one
 level down, in Advanced. One list puts the most likely room first, so the team doesn't compare raw signals. **D3:** the hand-over report
-writes itself from the mission: positions, chances, every reading behind each chance, and the route. Nobody copies readings onto paper (gallery picture "report"). **D4:**
+writes itself from the mission: positions, chances, every reading behind each chance, and the route. Nobody copies readings onto paper (gallery picture "report"; live at hound-ultra.vercel.app/app/#/report). **D4:**
 the odds rise reading by reading next to the reading that moved them (video 2:33 to 3:09), so the link between a finding and its evidence is on
 screen.
 
@@ -193,4 +193,4 @@ screen.
 
 **Built with:** JavaScript, three.js, WebGL, d3, Web Workers, Rapier, Transformers.js, WebLLM, Python, NumPy, C++, Arduino, ESP32-S3, Raspberry Pi, Blender
 **Tracks (GenHacks):** Choose one primary track — **Robotics & IoT** (recommended if hardware counts) or **AI, Agentic Systems, Cybersecurity, and Dev Tools** (other options: Healthcare & Environmental, Open).
-**Links:** https://github.com/Niss54/Hound-Ultra
+**Links:** https://hound-ultra.vercel.app · https://github.com/Niss54/Hound-Ultra
