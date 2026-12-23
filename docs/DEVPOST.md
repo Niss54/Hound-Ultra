@@ -1,7 +1,7 @@
 # Devpost draft (GenHacks)
 
 Target event: GenHacks (1 November to 26 December 2026, 5:00 pm ET) · Solo submission by Niss.
-Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra
+Film: https://youtu.be/Is7ASfy1tH8 · Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra
 See also the ready-to-paste GenHacks pack in `docs/devpost/genhacks/` (`README.md`, `story.md`, `disclosure.md`).
 The text that was submitted is longer than this draft: it adds a model table, the measured algorithms and all 24 workspaces (sections 6 and 7).
 Every number here is in docs/FACTS.md, docs/ROBOT_RESULTS.md or data/baselines.json.
@@ -193,4 +193,4 @@ screen.
 
 **Built with:** JavaScript, three.js, WebGL, d3, Web Workers, Rapier, Transformers.js, WebLLM, Python, NumPy, C++, Arduino, ESP32-S3, Raspberry Pi, Blender
 **Tracks (GenHacks):** Choose one primary track — **Robotics & IoT** (recommended if hardware counts) or **AI, Agentic Systems, Cybersecurity, and Dev Tools** (other options: Healthcare & Environmental, Open).
-**Links:** https://hound-ultra.vercel.app · https://github.com/Niss54/Hound-Ultra
+**Links:** https://hound-ultra.vercel.app · https://github.com/Niss54/Hound-Ultra · https://youtu.be/Is7ASfy1tH8

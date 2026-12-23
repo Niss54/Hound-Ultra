@@ -8,4 +8,4 @@
 
 **External dependencies.** three.js, d3, Rapier, Transformers.js and WebLLM load in the browser, and the in-browser models download once from Hugging Face. It needs no accounts, keys or paid services.
 
-**Where to look.** Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra
+**Where to look.** Film: https://youtu.be/Is7ASfy1tH8 · Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra

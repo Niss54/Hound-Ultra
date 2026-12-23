@@ -1,4 +1,4 @@
-**Project:** HOUND Command · **Author:** Niss (solo submission) · **Try it:** [hound-ultra.vercel.app](https://hound-ultra.vercel.app) · **Code:** [github.com/Niss54/Hound-Ultra](https://github.com/Niss54/Hound-Ultra) · **Event:** GenHacks · **Recommended track:** Robotics & IoT *(or AI, Agentic Systems, Cybersecurity, and Dev Tools)*
+**Project:** HOUND Command · **Author:** Niss (solo submission) · **Watch:** [demo video](https://youtu.be/Is7ASfy1tH8) · **Try it:** [hound-ultra.vercel.app](https://hound-ultra.vercel.app) · **Code:** [github.com/Niss54/Hound-Ultra](https://github.com/Niss54/Hound-Ultra) · **Event:** GenHacks · **Recommended track:** Robotics & IoT *(or AI, Agentic Systems, Cybersecurity, and Dev Tools)*
 
 ## Someone is alive behind that wall. The Wi-Fi signal already knows it.
 

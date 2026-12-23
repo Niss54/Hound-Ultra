@@ -14,7 +14,7 @@ Use `story.md` and `disclosure.md` as your master Devpost portfolio entry so you
 3. **Fill in the 3 live links on Devpost** *(kept blank in repo so nothing stale leaks)*:
    - **Try it URL:** `https://hound-ultra.vercel.app`
    - **Source code URL:** `https://github.com/Niss54/Hound-Ultra`
-   - **Video URL:** your public/unlisted YouTube or Vimeo demo link (check event max duration — many cap at **2–3 min**!)
+   - **Video URL:** `https://youtu.be/Is7ASfy1tH8`
 4. **Update the solo/team line:** Currently set to solo (**Niss**). Add teammates on Devpost if anyone joins for a specific event.
 5. **No API keys / `.env` needed on Vercel:** The web console is 100 % static HTML/CSS/ES modules. Every AI model runs client-side.
 

@@ -30,7 +30,7 @@ Other available tracks: `Healthcare & Environmental`, `Open`. (Organizers may re
 - [ ] **Video length check:** GenHacks recommends a demo video **up to 3 minutes** (judges may not watch past 3:00). The full script in `docs/VIDEO.md` matches the **3:59** cut — consider trimming ~60 s for the GenHacks upload, or keep the core demo (problem → live console → Wi-Fi AI → fusion → results) inside the first 3:00.
 - [x] **Public source code URL:** `https://github.com/Niss54/Hound-Ultra` (pushed to `origin/main`).
 - [x] **Live demo URL:** `https://hound-ultra.vercel.app`
-- [ ] **Demo video URL:** Upload your solo-narrated demo video to YouTube or Vimeo (public/unlisted with embedding enabled) and attach it on Devpost.
+- [x] **Demo video URL:** `https://youtu.be/Is7ASfy1tH8`
 - [ ] **AI & library disclosure:** Paste `disclosure.md` (or the AI/Tools section of `story.md`) into the Devpost project description, since GenHacks rules explicitly require crediting all open-source libraries, APIs, templates, and AI tools.
 - [ ] **Solo participant:** Ensure only **Niss** is listed on the Devpost submission team.
 - [ ] **Deadline:** Submit before **26 December 2026, 5:00 pm ET** (no late submissions accepted).
