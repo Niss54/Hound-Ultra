@@ -1,8 +1,7 @@
-# Devpost draft (GenHacks)
+# Devpost Master Draft (Multi-Hackathon / Portfolio)
 
-Target event: GenHacks (1 November to 26 December 2026, 5:00 pm ET) · Solo submission by Niss.
-Film: https://youtu.be/Is7ASfy1tH8 · Console: https://hound-ultra.vercel.app · Code: https://github.com/Niss54/Hound-Ultra
-See also the ready-to-paste GenHacks pack in `docs/devpost/genhacks/` (`README.md`, `story.md`, `disclosure.md`).
+Author: Niss (solo) · Live: https://hound-ultra.vercel.app · Video: https://youtu.be/Is7ASfy1tH8 · Code: https://github.com/Niss54/Hound-Ultra
+For ready-to-paste "Import from portfolio" docs, use `docs/devpost/portfolio/` (`DEVPOST_FIELDS.md`, `story.md`, `PITCH_VARIANTS.md`, `disclosure.md`, `QUICK_ADAPT.md`).
 The text that was submitted is longer than this draft: it adds a model table, the measured algorithms and all 24 workspaces (sections 6 and 7).
 Every number here is in docs/FACTS.md, docs/ROBOT_RESULTS.md or data/baselines.json.
 
@@ -192,5 +191,5 @@ screen.
 ---
 
 **Built with:** JavaScript, three.js, WebGL, d3, Web Workers, Rapier, Transformers.js, WebLLM, Python, NumPy, C++, Arduino, ESP32-S3, Raspberry Pi, Blender
-**Tracks (GenHacks):** Choose one primary track — **Robotics & IoT** (recommended if hardware counts) or **AI, Agentic Systems, Cybersecurity, and Dev Tools** (other options: Healthcare & Environmental, Open).
+**Suggested track types:** Robotics / Hardware / IoT · AI / ML / Computer Vision · Social Good / Disaster Relief · Education / Interactive Lab · Open Innovation.
 **Links:** https://hound-ultra.vercel.app · https://github.com/Niss54/Hound-Ultra · https://youtu.be/Is7ASfy1tH8

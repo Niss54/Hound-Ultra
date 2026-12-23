@@ -21,7 +21,7 @@ This file is the goal every agent works toward. Read it first, then `ARCHITECTUR
 ## The same goal, ten times bigger
 
 Build **HOUND Command**: the operating picture a rescue team would want in the first hours after a flood or an earthquake, and
-the best-looking, most complete student AI project in GenHacks.
+the best-looking, most complete student AI project in its portfolio.
 
 HOUND is a low-cost rover that drives into buildings that are not safe for people, stops, and senses through walls
 with a Wi-Fi neural network, a 24 GHz radar and a thermal camera. HOUND Command is the software around it: a
@@ -54,7 +54,7 @@ Judges score from a 2 to 4 minute video and the written description. They reward
 | Design and experience | 20 | The main action stands out; consistent design; less user effort; relationships made visible | One primary action per step; one design system; autoplay and a command palette; every finding linked to its evidence, on the map, the timeline and the graph |
 
 Eligibility facts that shape the work: improving an existing project is allowed if we say what existed before and
-what was built during the event (1 November to 26 December 2026); simulated, mocked and unfinished features must be
+what existed before and what was added for a given submission window; simulated, mocked and unfinished features must be
 labelled; a public GitHub repository and a 2 to 4 minute video are required.
 
 ## The capability list (target: all of these)
